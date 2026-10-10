@@ -1,0 +1,25 @@
+CREATE TABLE users (id INT PRIMARY KEY, name TEXT, age INT);
+CREATE INDEX idx_age ON users (age);
+INSERT INTO users VALUES (1, 'Alice', 25);
+INSERT INTO users VALUES (2, 'Bob', 30);
+INSERT INTO users VALUES (3, 'Charlie', 25);
+INSERT INTO users VALUES (4, 'Diana', 35);
+SELECT * FROM users;
+SELECT * FROM users WHERE age > 25;
+SELECT age, COUNT(*) FROM users GROUP BY age;
+SELECT * FROM users ORDER BY age DESC;
+SELECT * FROM users ORDER BY name LIMIT 2;
+CREATE TABLE products (id INT PRIMARY KEY, name TEXT, price INT);
+INSERT INTO products VALUES (1, 'Laptop', 50000);
+INSERT INTO products VALUES (2, 'Phone', 30000);
+SELECT * FROM products;
+BEGIN;
+INSERT INTO users VALUES (5, 'Eve', 28);
+SELECT * FROM users;
+ROLLBACK;
+SELECT * FROM users;
+UPDATE users SET age = 31 WHERE name = 'Bob';
+SELECT * FROM users WHERE name = 'Bob';
+DELETE FROM users WHERE age < 26;
+SELECT * FROM users;
+.exit

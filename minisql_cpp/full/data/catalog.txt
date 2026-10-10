@@ -1,0 +1,19 @@
+TABLE
+products
+id
+3
+id INT 1
+name TEXT 0
+price INT 0
+1
+id
+TABLE
+users
+id
+3
+id INT 1
+name TEXT 0
+age INT 0
+2
+id
+age
