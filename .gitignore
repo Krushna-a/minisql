@@ -1,0 +1,13 @@
+*.exe
+*.o
+*.obj
+*.out
+*.so
+*.dll
+*.dylib
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+.DS_Store
