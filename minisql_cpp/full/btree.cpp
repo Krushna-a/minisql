@@ -1,3 +1,4 @@
+// B-tree index implementation - optimized for fast lookups
 #include "btree.h"
 
 NormKey BTree::normalize(const Value& key) {
