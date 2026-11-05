@@ -1,3 +1,4 @@
+// SQL lexer - tokenizes SQL statements
 #include "lexer.h"
 #include <cctype>
 #include <algorithm>
