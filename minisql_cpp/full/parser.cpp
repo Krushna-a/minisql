@@ -1,3 +1,4 @@
+// Query parser with error handling
 #include "parser.h"
 #include <algorithm>
 #include <stdexcept>
