@@ -1,3 +1,4 @@
+// Query executor using Volcano model
 #include "executor.h"
 #include "engine.h"
 #include <algorithm>
