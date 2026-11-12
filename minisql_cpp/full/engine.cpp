@@ -1,3 +1,4 @@
+// Transaction engine with ACID guarantees
 #include "engine.h"
 #include "lexer.h"
 #include "parser.h"
