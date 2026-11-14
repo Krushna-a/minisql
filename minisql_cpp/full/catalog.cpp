@@ -1,3 +1,4 @@
+// Schema catalog management
 #include "catalog.h"
 #include <fstream>
 #include <sstream>
