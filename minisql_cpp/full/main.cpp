@@ -1,3 +1,4 @@
+// Interactive REPL for database
 #include "engine.h"
 #include <iostream>
 #include <string>
