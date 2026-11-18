@@ -51,9 +51,10 @@ All the same SQL features as the Python version:
 
 ---
 
-## Quick Start
+## Running the Database
 
-Compile and run:
+### Compilation
+Compile with GCC 16.2.0 or later:
 ```bash
 ./build_all.bat          # Windows
 ./minisql.exe            # Run
