@@ -249,9 +249,9 @@ pytest tests/                        # Python tests
 
 ## What I Learned
 
-Building this taught me:
-- How B-tree indexes actually work (not just theory)
-- Real transaction semantics (ACID properties in practice)
+Building this project taught me:
+- How B-tree indexes work at a low level (not just theory)
+- Real-world transaction semantics and ACID properties
 - Query optimization techniques (when to use indexes)
 - Systems programming in both high-level and low-level languages
 - Memory management and performance tuning
