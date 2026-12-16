@@ -10,14 +10,14 @@ After building the Python version, I wanted to see how much faster I could make 
 
 ## Stats
 
-| Item | Value |
-|------|-------|
-| **Binary Size** | 411 KB |
+| Item             | Value                              |
+| ---------------- | ---------------------------------- |
+| **Binary Size**  | 411 KB                             |
 | **Source Files** | 17 (8 headers + 9 implementations) |
-| **Total Lines** | ~3,000 |
-| **Standard** | C++17 |
-| **Compiler** | GCC 16.2.0 |
-| **Performance** | 10-50x faster than Python |
+| **Total Lines**  | ~3,000                             |
+| **Standard**     | C++17                              |
+| **Compiler**     | GCC 16.2.0                         |
+| **Performance**  | 10-50x faster than Python          |
 
 ---
 
@@ -40,6 +40,7 @@ main.cpp            → Interactive REPL (160 lines)
 ## Features
 
 All the same SQL features as the Python version:
+
 - CREATE TABLE, CREATE INDEX
 - INSERT, UPDATE, DELETE, SELECT
 - WHERE, GROUP BY, ORDER BY, LIMIT, JOIN
@@ -54,7 +55,9 @@ All the same SQL features as the Python version:
 ## Running the Database
 
 ### Compilation
+
 Compile with GCC 16.2.0 or later:
+
 ```bash
 ./build_all.bat          # Windows
 ./minisql.exe            # Run
@@ -68,6 +71,7 @@ g++ -std=c++17 -O2 -o minisql.exe *.cpp
 ## 💡 Usage Examples
 
 ### Interactive Session
+
 ```sql
 sql> CREATE TABLE users (id INT PRIMARY KEY, name TEXT, age INT);
 OK
@@ -82,14 +86,14 @@ sql> INSERT INTO users VALUES (2, 'Bob', 30);
 OK
 
 sql> SELECT * FROM users WHERE age > 25;
-age     id      name    
-30      2       Bob     
+age     id      name
+30      2       Bob
 1 rows
 
 sql> SELECT age, COUNT(*) FROM users GROUP BY age;
-COUNT(*)        age     
-1               25      
-1               30      
+COUNT(*)        age
+1               25
+1               30
 2 rows
 
 sql> BEGIN;
@@ -102,9 +106,9 @@ sql> ROLLBACK;
 OK
 
 sql> SELECT * FROM users;
-age     id      name    
-25      1       Alice   
-30      2       Bob     
+age     id      name
+25      1       Alice
+30      2       Bob
 2 rows
 ```
 
@@ -131,12 +135,12 @@ No raw pointers, proper RAII, move semantics throughout.
 
 Benchmarked on my machine (Intel i7, 16GB RAM):
 
-| Operation | Python | C++ | Speedup |
-|-----------|--------|-----|---------|
-| INSERT 1K rows | 150ms | 8ms | 18.7x |
-| Full scan 10K | 45ms | 3ms | 15x |
-| Index lookup | 0.8ms | 0.05ms | 16x |
-| JOIN 1K×1K | 850ms | 65ms | 13x |
+| Operation      | Python | C++    | Speedup |
+| -------------- | ------ | ------ | ------- |
+| INSERT 1K rows | 150ms  | 8ms    | 18.7x   |
+| Full scan 10K  | 45ms   | 3ms    | 15x     |
+| Index lookup   | 0.8ms  | 0.05ms | 16x     |
+| JOIN 1K×1K     | 850ms  | 65ms   | 13x     |
 
 Memory: 15 MB (C++) vs 120 MB (Python) = **8x less**
 
@@ -145,11 +149,18 @@ Memory: 15 MB (C++) vs 120 MB (Python) = **8x less**
 ## Testing
 
 Run comprehensive tests:
+
 ```bash
 ./minisql.exe < test_full.txt
 ```
 
 Covers: table creation, indexes, CRUD, transactions, aggregates, joins, sorting.
+
+---
+
+## Acknowledgments
+
+Built with assistance from [Claude](https://claude.ai) (Anthropic) for architecture design and implementation guidance.
 
 ---
 
