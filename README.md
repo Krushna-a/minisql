@@ -4,8 +4,8 @@ My high-performance C++ port of the Python database engine. This version is 10-5
 
 ## Overview
 
-After building the Python version, I wanted to see how much faster I could make it in C++. Using modern C++17 features (std::variant, std::unique_ptr, std::optional), I ported the entire codebase - ~3,000 lines of optimized code.
-
+After building the Python version, I wanted to see how much faster I could make it in C++. Using modern C++17 features (std::variant, std::unique_ptr), I ported the entire codebase - ~3,000 lines of optimized code.
+[![Architecture diagram of krushna-a/minisql](https://gitdiagram.com/krushna-a/minisql/diagram.png)](https://gitdiagram.com/krushna-a/minisql?utm_source=readme&utm_medium=picture)
 ---
 
 ## Stats
